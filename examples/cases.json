@@ -1,0 +1,17 @@
+[
+  {
+    "name": "fully supported",
+    "reference": "The plan costs $20.",
+    "answer": "The plan costs $20."
+  },
+  {
+    "name": "unsupported",
+    "reference": "The plan costs $20.",
+    "answer": "The plan includes insurance."
+  },
+  {
+    "name": "mixed",
+    "reference": "The plan costs $20.",
+    "answer": "The plan costs $20. The plan includes insurance."
+  }
+]
